@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة python_mollusc للغة APL
 
 مكتبة clamd للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clamd`.
